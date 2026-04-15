@@ -1,10 +1,15 @@
 package com.pluralsight;
 
 public class ForLoop {
-    public static void main(String[] arg){
+    public static void main(String[] arg) throws InterruptedException{
+        for (int i = 10; i > 0; i--){
+            System.out.println(i);
+            Thread.sleep(1000);
+            if(i == 1) {
 
-        for (int i = 0; i < 5; i++){
-            System.out.println("I love Java toooo!");
+                System.out.println("Launch!");
+            }
+
         }
     }
 }
